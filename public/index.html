@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>全球科技产业新闻网</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>全球科技产业新闻网</h1>
+      <p class="subtitle">半导体 · 人工智能 · 比特币</p>
+      <nav class="category-nav">
+        <button class="cat-btn active" data-category="all">全部</button>
+        <button class="cat-btn" data-category="semiconductor">半导体</button>
+        <button class="cat-btn" data-category="ai">人工智能</button>
+        <button class="cat-btn" data-category="bitcoin">比特币</button>
+      </nav>
+      <div class="controls">
+        <button id="translateBtn" class="action-btn">翻译成中文</button>
+        <button id="refreshBtn" class="action-btn secondary">刷新新闻</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>正在加载新闻...</p>
+    </div>
+    <div id="translateLoading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>正在翻译，请稍候...</p>
+    </div>
+    <div id="newsGrid" class="news-grid"></div>
+    <div id="emptyState" class="empty-state hidden">
+      <p>暂无新闻，请点击刷新按钮重试</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>数据来源：公开RSS聚合 | 自动翻译由 MyMemory 提供</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
